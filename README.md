@@ -34,7 +34,7 @@ git config --global user.email "tu.correo@ejemplo.com"
 
 1. Inicializa el repositorio Git local en la carpeta del proyecto. Asegurate antes de borrar si lo hubiera el subdirectorio `.git`
 2. Desde tu terminal, sitúate dentro de la carpeta de tu proyecto Java `core/src/main/java/com/politecnicomalaga/libgdxe1/`.
-3. Asegúrate de estar trabajando en la rama principal y llamarla `main` en el caso de que no llame así.
+3. Asegúrate de estar trabajando en la rama principal y llamarla `main` en el caso de que no se llame así.
 4. Prepara los archivos del proyecto y realiza tu **primer commit** sobre la rama principal con un mensaje descriptivo "Primer commit: base del proyecto Java"
 5. Comprueba el historial (no el estado)
 
